@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conbart — Proof that travels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ NAV / MASTHEAD STRIP ============ -->
+<header class="masthead">
+  <div class="masthead-inner">
+    <a href="#top" class="word-mark">Conbart</a>
+    <nav class="masthead-nav">
+      <a href="#how">How it works</a>
+      <a href="#proof">The credential</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <a href="#join" class="masthead-cta">Get verified <span class="arrow">→</span></a>
+  </div>
+  <div class="masthead-rule"></div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <p class="eyebrow">No. 001 — Trust Infrastructure, est. 2026</p>
+
+      <h1 class="hero-title">
+        <span class="line">Talent isn’t</span>
+        <span class="line">the problem.</span>
+        <span class="line line-accent"><em>Proof</em> is.</span>
+      </h1>
+
+      <div class="hero-side">
+        <p class="hero-dek">
+          Conbart turns real skill into a credential that travels —
+          earned in an afternoon, verified in one click, believed
+          by every client who sees it.
+        </p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">Start a challenge</a>
+          <a href="#how" class="btn btn-ghost">See how it works</a>
+        </div>
+        <p class="hero-meta">Free to attempt · No card required · 9 tracks live</p>
+      </div>
+    </div>
+
+    <div class="hero-figure" id="stampStage">
+      <div class="credential-card" id="credCard">
+        <div class="credential-top">
+          <span class="credential-kicker">Conbart Verified</span>
+          <span class="credential-track">UI / UX Design — Expert</span>
+        </div>
+        <div class="credential-rule"></div>
+        <div class="credential-name">Adaeze&nbsp;O.</div>
+        <p class="credential-sub">Lagos, Nigeria</p>
+        <div class="credential-bar-row">
+          <span>Percentile</span>
+          <div class="credential-bar"><div class="credential-bar-fill"></div></div>
+          <span class="credential-bar-num">Top 7%</span>
+        </div>
+        <p class="credential-skills">Wireframing · Visual design · Prototyping · Handoff</p>
+        <div class="stamp-zone" id="stampZone"></div>
+      </div>
+
+      <button class="stamp" id="stampBtn" aria-label="Press to verify the credential">
+        <svg viewBox="0 0 200 200" class="stamp-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+          <circle cx="100" cy="100" r="92" class="stamp-ring-outer"/>
+          <circle cx="100" cy="100" r="78" class="stamp-ring-inner"/>
+          <path id="stampTextPathTop" d="M 28,100 A 72,72 0 0 1 172,100" fill="none"/>
+          <path id="stampTextPathBottom" d="M 172,100 A 72,72 0 0 1 28,100" fill="none"/>
+          <text class="stamp-text">
+            <textPath href="#stampTextPathTop" xlink:href="#stampTextPathTop" startOffset="50%" text-anchor="middle">VERIFIED SKILL</textPath>
+          </text>
+          <text class="stamp-text">
+            <textPath href="#stampTextPathBottom" xlink:href="#stampTextPathBottom" startOffset="50%" text-anchor="middle">CONBART · CONBART</textPath>
+          </text>
+          <text x="100" y="112" class="stamp-center" text-anchor="middle">C</text>
+        </svg>
+        <span class="stamp-hint">press to stamp</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE STRIP ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>DESIGN&nbsp;&nbsp;◆&nbsp;&nbsp;ENGINEERING&nbsp;&nbsp;◆&nbsp;&nbsp;COPYWRITING&nbsp;&nbsp;◆&nbsp;&nbsp;PRODUCT&nbsp;&nbsp;◆&nbsp;&nbsp;MARKETING&nbsp;&nbsp;◆&nbsp;&nbsp;DATA&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+      <span>DESIGN&nbsp;&nbsp;◆&nbsp;&nbsp;ENGINEERING&nbsp;&nbsp;◆&nbsp;&nbsp;COPYWRITING&nbsp;&nbsp;◆&nbsp;&nbsp;PRODUCT&nbsp;&nbsp;◆&nbsp;&nbsp;MARKETING&nbsp;&nbsp;◆&nbsp;&nbsp;DATA&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ THE PROBLEM (editorial column) ============ -->
+  <section class="problem" id="problem">
+    <div class="section-label">
+      <span class="label-num">01</span>
+      <span class="label-text">The brief</span>
+    </div>
+    <div class="problem-grid">
+      <h2 class="problem-head">Every freelancer<br>has the same<br>first client problem.</h2>
+      <div class="problem-copy">
+        <p>
+          You can do the work. You just can't prove it to a stranger
+          fast enough to win the job. So the bid goes to whoever
+          <em>looks</em> safer — more reviews, a familiar name, a longer
+          history. Not whoever's better.
+        </p>
+        <p>
+          Portfolios can be staged. Reviews take months to accumulate.
+          A university certificate says nothing about whether you can
+          actually ship. None of it is built to be checked in the
+          thirty seconds a client actually spends deciding.
+        </p>
+        <p class="problem-pull">Clients aren't grading your skill.<br>They're grading your risk.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how" id="how">
+    <div class="section-label">
+      <span class="label-num">02</span>
+      <span class="label-text">The process</span>
+    </div>
+    <h2 class="how-head">From unproven<br>to on the record.</h2>
+
+    <div class="how-list">
+      <article class="how-row" data-row="1">
+        <div class="how-row-num">01</div>
+        <div class="how-row-body">
+          <h3>Pick a track and sit the challenge</h3>
+          <p>A real client-style brief — not a quiz. Build a flow, fix a bug, write the copy. Forty-five minutes, no portfolio required to start.</p>
+        </div>
+        <div class="how-row-tag">~45 min</div>
+      </article>
+
+      <article class="how-row" data-row="2">
+        <div class="how-row-num">02</div>
+        <div class="how-row-body">
+          <h3>Work is graded against a fixed rubric</h3>
+          <p>An AI reader scores the submission the same way every time. A working practitioner in the field spot-checks the result before it's final.</p>
+        </div>
+        <div class="how-row-tag">24 hrs</div>
+      </article>
+
+      <article class="how-row" data-row="3">
+        <div class="how-row-num">03</div>
+        <div class="how-row-body">
+          <h3>The credential is issued — and it travels</h3>
+          <p>One link. Drop it in an Upwork bio, a LinkedIn post, a cold email. Anyone can verify it in one click, no account needed.</p>
+        </div>
+        <div class="how-row-tag">Instant</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ THE CREDENTIAL (proof detail) ============ -->
+  <section class="proof" id="proof">
+    <div class="section-label section-label-light">
+      <span class="label-num">03</span>
+      <span class="label-text">The artifact</span>
+    </div>
+
+    <div class="proof-grid">
+      <div class="proof-copy">
+        <h2>What a client<br>actually sees.</h2>
+        <ul class="proof-points">
+          <li>
+            <span class="proof-point-mark">—</span>
+            <div><strong>A score, not a star rating.</strong> Percentile rank against everyone else in that track, this month.</div>
+          </li>
+          <li>
+            <span class="proof-point-mark">—</span>
+            <div><strong>A date stamp.</strong> Credentials lapse after 18 months. What you see is current, not historic.</div>
+          </li>
+          <li>
+            <span class="proof-point-mark">—</span>
+            <div><strong>A verification link.</strong> One click confirms it's real — no login, no waiting on a reference call.</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="proof-visual">
+        <div class="ledger">
+          <div class="ledger-row ledger-head">
+            <span>Track</span><span>Level</span><span>Issued</span><span>Status</span>
+          </div>
+          <div class="ledger-row">
+            <span>UI / UX Design</span><span>Expert</span><span>Jun 2026</span><span class="status status-live">Active</span>
+          </div>
+          <div class="ledger-row">
+            <span>Backend Dev</span><span>Intermediate</span><span>Mar 2026</span><span class="status status-live">Active</span>
+          </div>
+          <div class="ledger-row">
+            <span>Copywriting</span><span>Beginner</span><span>Jan 2025</span><span class="status status-expired">Lapsed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRACKS ============ -->
+  <section class="tracks" id="tracks">
+    <div class="section-label">
+      <span class="label-num">04</span>
+      <span class="label-text">Tracks open now</span>
+    </div>
+    <h2 class="tracks-head">Pick your discipline.</h2>
+
+    <div class="tracks-grid">
+      <button class="track-card" data-track="design">
+        <span class="track-index">01</span>
+        <span class="track-name">UI / UX Design</span>
+        <span class="track-detail">Wireframes → polished flow</span>
+      </button>
+      <button class="track-card" data-track="dev">
+        <span class="track-index">02</span>
+        <span class="track-name">Engineering</span>
+        <span class="track-detail">Ship a working feature</span>
+      </button>
+      <button class="track-card" data-track="copy">
+        <span class="track-index">03</span>
+        <span class="track-name">Copywriting</span>
+        <span class="track-detail">Brief → finished campaign</span>
+      </button>
+      <button class="track-card" data-track="pm">
+        <span class="track-index">04</span>
+        <span class="track-name">Product Management</span>
+        <span class="track-detail">Spec a real roadmap call</span>
+      </button>
+      <button class="track-card" data-track="marketing">
+        <span class="track-index">05</span>
+        <span class="track-name">Growth Marketing</span>
+        <span class="track-detail">Plan and pitch a launch</span>
+      </button>
+      <button class="track-card" data-track="data">
+        <span class="track-index">06</span>
+        <span class="track-name">Data Analysis</span>
+        <span class="track-detail">Messy dataset → insight</span>
+      </button>
+    </div>
+    <p class="tracks-note" id="tracksNote">Select a track to preview its challenge brief.</p>
+  </section>
+
+  <!-- ============ STATS / WHY NOW ============ -->
+  <section class="stats">
+    <div class="stats-row">
+      <div class="stat">
+        <span class="stat-num" data-count="45">0</span>
+        <span class="stat-unit">min</span>
+        <span class="stat-label">average time to first credential</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="93">0</span>
+        <span class="stat-unit">%</span>
+        <span class="stat-label">of holders say it changed a client reply</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="9">0</span>
+        <span class="stat-unit"></span>
+        <span class="stat-label">disciplines verifiable today</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="1">0</span>
+        <span class="stat-unit">click</span>
+        <span class="stat-label">for any client to confirm a badge</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="pricing" id="pricing">
+    <div class="section-label section-label-light">
+      <span class="label-num">05</span>
+      <span class="label-text">Terms</span>
+    </div>
+    <h2 class="pricing-head">Free to prove it.<br>Paid to go further.</h2>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p class="price-amount">Free</p>
+        <p class="price-desc">Sit any challenge, earn the badge, share the link.</p>
+        <ul>
+          <li>One active credential per track</li>
+          <li>Standard grading queue</li>
+          <li>Public verification link</li>
+        </ul>
+        <a href="#join" class="btn btn-outline">Start free</a>
+      </div>
+
+      <div class="price-card price-card-feature">
+        <span class="price-pill">Most chosen</span>
+        <h3>Pro</h3>
+        <p class="price-amount">$9<span>/mo</span></p>
+        <p class="price-desc">For freelancers actively pitching new clients.</p>
+        <ul>
+          <li>Priority 24-hr grading</li>
+          <li>Percentile + skill breakdown</li>
+          <li>Custom credential page</li>
+          <li>Re-sit anytime</li>
+        </ul>
+        <a href="#join" class="btn btn-primary">Go Pro</a>
+      </div>
+
+      <div class="price-card">
+        <h3>Business</h3>
+        <p class="price-amount">Custom</p>
+        <p class="price-desc">For agencies and platforms hiring verified talent.</p>
+        <ul>
+          <li>Searchable talent pool</li>
+          <li>Bulk verification API</li>
+          <li>Dedicated account support</li>
+        </ul>
+        <a href="#join" class="btn btn-outline">Talk to us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING / CTA ============ -->
+  <section class="closer" id="join">
+    <p class="closer-eyebrow">Ready when you are</p>
+    <h2 class="closer-head">Sit one challenge.<br>Carry it everywhere.</h2>
+    <form class="closer-form" id="closerForm">
+      <input type="email" placeholder="you@domain.com" required aria-label="Email address">
+      <button type="submit">Get started <span class="arrow">→</span></button>
+    </form>
+    <p class="closer-note" id="closerNote">No card required. Your first challenge is free.</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <span class="word-mark word-mark-small">Conbart</span>
+    <p>Proof that travels.</p>
+  </div>
+  <div class="footer-cols">
+    <div>
+      <h4>Product</h4>
+      <a href="#how">How it works</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-rule"></div>
+  <div class="footer-bottom">
+    <span>© 2026 Conbart. All credentials verified independently.</span>
+    <span class="footer-edition">Edition No. 001</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
